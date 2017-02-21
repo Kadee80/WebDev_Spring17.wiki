@@ -9,8 +9,8 @@ Please follow the following template to add your Name, Blog Link, and Class Repo
 
 ***
 
-### First Name, Last Name
-[Link to Blog Post](https://github.com/Kadee80/WebDev_Spring17)
+### Natalia, Shen
+[Link to Blog Post](sites.bxmc.poly.edu/~nataliashen/Webdev)
 
 [Link to Github Repo](https://github.com/Kadee80/WebDev_Spring17)
 
