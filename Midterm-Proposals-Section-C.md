@@ -15,3 +15,11 @@ Please follow the following template to add your Name, Blog Link, and Class Repo
 [Link to Github Repo](https://github.com/Kadee80/WebDev_Spring17)
 
 ***
+
+Edan
+
+[Link to Blog Post](http://sites.bxmc.poly.edu/~edanashkenazi/WebDev/index.php/2017/02/21/midterm-proposal/)
+
+[Link to Github Repo](https://github.com/Kadee80/WebDev_Spring17)
+
+***
