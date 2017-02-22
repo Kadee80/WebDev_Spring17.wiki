@@ -123,6 +123,7 @@ Hung K Huynh
 Joris W Kwong
 
 [Link to Proposal]()
+
 [Link to Github Repo](https://github.com/Yergus/Web_Dev_HW)
 
 ***
@@ -132,3 +133,11 @@ Natalia Shen
 [Link to Proposal](http://sites.bxmc.poly.edu/~nataliashen/Webdev/)
 
 [Link to Github Repo](https://github.com/nataliashen/Web-development-HW)
+
+***
+
+David Joseph Verghese
+
+[Link to Proposal]()
+
+[Link to Github Repo](https://github.com/davidverghese/David-Verghese-Web-Development-Homework)
