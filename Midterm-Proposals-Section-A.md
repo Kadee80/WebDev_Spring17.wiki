@@ -1,3 +1,9 @@
+# Midterm Proposals Section A
+
+Please email me your Midterm Proposal  Blog Link and Class Repository Link to this page before presenting:
+
+***
+
 Adam
 
 [Link to Proposal]()
