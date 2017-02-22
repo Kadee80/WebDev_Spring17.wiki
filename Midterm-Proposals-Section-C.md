@@ -6,6 +6,7 @@ Matthew L Chan
 
 [Link to Blog Proposal](http://sites.bxmc.poly.edu/~matthewchan/webdev/index.php/2017/02/21/midterm-proposal/
 )
+
 [Link to Github Repo](https://github.com/chanmatthew/IntroWebDev)
 
 ***
@@ -123,3 +124,11 @@ Joris W Kwong
 
 [Link to Proposal]()
 [Link to Github Repo](https://github.com/Yergus/Web_Dev_HW)
+
+***
+
+Natalia Shen
+
+[Link to Proposal](http://sites.bxmc.poly.edu/~nataliashen/Webdev/)
+
+[Link to Github Repo](https://github.com/nataliashen/Web-development-HW)
