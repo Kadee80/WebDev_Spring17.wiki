@@ -2,14 +2,16 @@
 
 Please follow the following template to add your Name, Blog Link, and Class Repository Link to this page before presenting:
 
-### Matthew L Chan
+Matthew L Chan
+
 [Link to Blog Proposal](http://sites.bxmc.poly.edu/~matthewchan/webdev/index.php/2017/02/21/midterm-proposal/
 )
 [Link to Github Repo](https://github.com/chanmatthew/IntroWebDev)
 
 ***
 
-### Michael Alexander Vestal
+Michael Alexander Vestal
+
 [Link to Proposal](https://docs.google.com/presentation/d/1iTxUGBGOTzUzwgAI2QXoGyWXJoFk2sPmsalI8rQhhN4/edit?usp=sharing)
 
 [Link to Github Repo](https://github.com/mav439/webdevelopmentHW.git)
