@@ -117,3 +117,9 @@ Hung K Huynh
 
 [Link to Github Repo](https://github.com/hung13/WebDevHw)
 
+***
+
+Joris W Kwong
+
+[Link to Proposal]()
+[Link to Github Repo](https://github.com/Yergus/Web_Dev_HW)
