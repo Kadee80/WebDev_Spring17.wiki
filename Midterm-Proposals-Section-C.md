@@ -141,3 +141,11 @@ David Joseph Verghese
 [Link to Proposal]()
 
 [Link to Github Repo](https://github.com/davidverghese/David-Verghese-Web-Development-Homework)
+
+***
+
+Huiwah Chiang
+
+[Link to Proposal](https://webdevclassblog.wordpress.com/2017/02/19/first-blog-post/)
+
+[Link to Github Repo](https://github.com/hwwc518/Web-Dev-Homework)
