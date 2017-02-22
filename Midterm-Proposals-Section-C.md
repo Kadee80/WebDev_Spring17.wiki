@@ -1,6 +1,6 @@
 # Midterm Project Proposals Section C:
 
-Please follow the following template to add your Name, Blog Link, and Class Repository Link to this page before presenting:
+Please email me your Midterm Proposal  Blog Link and Class Repository Link to this page before presenting:
 
 Matthew L Chan
 
