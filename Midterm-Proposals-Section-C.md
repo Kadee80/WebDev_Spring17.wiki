@@ -39,7 +39,7 @@ Greta Kovacs
 
 Maria Averianova
 
-[Link to Proposal](ma3669.nyuad.im)
+[Link to Proposal](http://ma3669.nyuad.im/)
 
 [Link to Github Repo](https://github.com/MiaAverianova/Web_Dev_HW/tree/master/Week_4/Midterm%20Proposal)
 
