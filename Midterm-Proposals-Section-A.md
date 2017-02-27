@@ -29,7 +29,7 @@ Asim
 ***
 Brendan
 
-[Link to Proposal]()
+[Link to Proposal](http://sites.bxmc.poly.edu/~brendanboursiquot/WebDev/index.php/2017/02/22/midterm-proposal/)
 
 [Link to Github Repo](https://github.com/brendanb96/webHWnigmatic)
 
